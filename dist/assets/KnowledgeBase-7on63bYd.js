@@ -1,0 +1,1 @@
+import{_ as s,o as e,c as a,e as c,H as n}from"./index-DO4qLlZe.js";const r={class:"knowledge-page"},_={__name:"KnowledgeBase",setup(l){return(o,p)=>{const t=n("router-view");return e(),a("div",r,[(e(),c(t,{key:o.$route.fullPath}))])}}},u=s(_,[["__scopeId","data-v-66228abe"]]);export{u as default};
